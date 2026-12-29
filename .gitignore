@@ -1,0 +1,38 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+wheels/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Django / Database / Logs
+*.sqlite3
+*.sqlite3-journal
+db.sqlite3*
+staticfiles/
+media/
+*.log
+local_settings.py
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
