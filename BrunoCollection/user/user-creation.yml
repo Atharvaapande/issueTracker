@@ -1,0 +1,22 @@
+info:
+  name: user-creation
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://127.0.0.1:8000/issuetracker/create-user/
+  body:
+    type: json
+    data: |-
+      {
+        "name":"nira"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
